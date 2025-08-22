@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tecnologias Web e JavaScript Avançado</title>
+    <link rel="stylesheet" href="./src/css/style.css">
+</head>
+<body>
+    <header>
+        <h1 id="titulo">Tecnologias Web e JavaScript</h1>
+        <p>Exemplos interativos avançados com JS</p>
+    </header>
+
+    <main>
+        <!-- Seção 1 -->
+        <section>
+            <h2>1. Alterar texto dinamicamente</h2>
+            <p id="texto">Este texto será alterado quando você clicar no botão.</p>
+            <button onclick="mudarTexto()">Clique aqui!</button>
+        </section>
+
+        <!-- Seção 2 -->
+        <section>
+            <h2>2. Contador animado</h2>
+            <p>Você clicou no botão <span id="contador">0</span> vezes.</p>
+            <button onclick="contar()">Clique para contar</button>
+        </section>
+
+        <!-- Seção 3 -->
+        <section>
+            <h2>3. Animação de cores de fundo</h2>
+            <button onclick="iniciarAnimacao()">Iniciar Animação</button>
+            <button onclick="pararAnimacao()">Parar Animação</button>
+        </section>
+
+        <!-- Seção 4 -->
+        <section>
+            <h2>4. Exibir data e hora atual</h2>
+            <button onclick="mostrarData()">Mostrar Data e Hora</button>
+            <p id="dataHora"></p>
+        </section>
+
+        <!-- Seção 5 -->
+        <section>
+            <h2>5. Somar dois números</h2>
+            <input type="number" id="num1" placeholder="Número 1">
+            <input type="number" id="num2" placeholder="Número 2">
+            <button onclick="somar()">Somar</button>
+            <p>Resultado: <span id="resultado">0</span></p>
+        </section>
+
+        <!-- Seção 6 -->
+        <section>
+            <h2>6. Validação de formulário</h2>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <button onclick="validarNome()">Enviar</button>
+            <p id="mensagem"></p>
+        </section>
+    </main>
+
+    <script src="./src/js/script.js"></script>
+</body>
+</html>

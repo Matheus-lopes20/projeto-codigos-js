@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f0f0f0;
+    transition: background-color 0.5s;
+}
+header {
+    background: #4caf50;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+main {
+    padding: 2rem;
+}
+section {
+    background: white;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+section:hover {
+    transform: translateY(-5px);
+}
+h2 {
+    color: #333;
+}
+button {
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    background: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #45a049;
+}
+input {
+    margin: 0.5rem 0.5rem 0.5rem 0;
+    padding: 0.3rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+code {
+    background: #eee;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+.blink {
+    animation: piscar 1s infinite;
+}
+@keyframes piscar {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+}
